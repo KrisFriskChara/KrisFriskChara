@@ -1,9 +1,9 @@
 - 👋 Hi, I’m @KrisFriskChara
-- 👀 I’m interested by undertle .
-- 🌱 I’m currently learning nothing.
+- 👀 I’m interested by undertle.
+- 🌱 I’m currently learning reverse engineering and code.
 - 💞️ I’m looking to collaborate on videos games code.
 - 📫 How to reach me nolancampayo@gmail.com .
-- 😄 Pronouns: ...
+- 😄 Pronouns:He/Him
 - ⚡ Fun fact: ...
 
 <!---
